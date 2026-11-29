@@ -12,3 +12,4 @@
 
 \- `git branch -d nombre`: borra una rama que ya fue fusionada.
 
+- `git diff`: muestra los cambios que aún no has confirmado antes de hacer commit.
